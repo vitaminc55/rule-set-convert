@@ -8,6 +8,10 @@
                 "api.music.bool.run"
             ],
             "domain_suffix":[
+                "workbuddy.cn",
+                "workbuddy.link",
+                "ssh.github.com",
+                "altssh.github.com",
                 "immersivetranslate.com",
                 "syncthing.net",
                 "contaboserver.net",
